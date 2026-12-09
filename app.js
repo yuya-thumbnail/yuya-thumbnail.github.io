@@ -117,7 +117,15 @@
     btn.appendChild(thumb);
 
     var row = el("div", "meta-row");
-    var av = el("div", "avatar", "佑");
+    var av = el("div", "avatar");
+    var avImg = document.createElement("img");
+    avImg.src = "images/avatar.jpg";
+    avImg.alt = "";
+    avImg.width = 400;
+    avImg.height = 400;
+    avImg.loading = "lazy";
+    avImg.decoding = "async";
+    av.appendChild(avImg);
     av.setAttribute("aria-hidden", "true");
     row.appendChild(av);
     var meta = el("div", "meta");
