@@ -1295,3 +1295,24 @@ body { color: var(--text); }
   :root[data-theme="dark"] .thumb, :root[data-theme="dark"] .card:hover .thumb,
   :root:not([data-theme="light"]) .thumb, :root:not([data-theme="light"]) .card:hover .thumb { border-radius: 0; }
 }
+
+/* ===== スマホで「PC表示」：viewport を 1440px にしてPCレイアウトを縮小表示 =====
+   画面上では約1/3に縮むので、切り替えボタンだけ大きくして押しやすく・見分けやすくする
+   （390px幅の端末で、ボタン1つが画面上およそ 44px 以上の高さ・幅になる） */
+:root[data-pc-on-phone="on"] .site-header .header-inner { padding-top: 14px; padding-bottom: 14px; }
+:root[data-pc-on-phone="on"] .header-controls { gap: 24px; }
+:root[data-pc-on-phone="on"] .seg { padding: 6px; gap: 6px; border-width: 3px; border-radius: 14px; }
+/* scale = 1440 / 端末幅。端末が広いほど（横向きなど）控えめに */
+:root[data-pc-on-phone="on"] .seg-btn {
+  min-height: 150px; min-width: 0; padding: 0 30px; gap: 16px;
+  font-size: 44px; border-radius: 10px; justify-content: center;
+}
+:root[data-pc-on-phone="on"] .seg-btn span { display: inline; }
+:root[data-pc-on-phone="on"] .seg-btn svg { width: 64px; height: 64px; }
+:root[data-pc-on-phone="on"] .icon-btn { width: 150px; height: 150px; border-width: 3px; border-radius: 14px; }
+:root[data-pc-on-phone="on"] .icon-btn svg { width: 68px; height: 68px; }
+/* 左のサイト名はPCと同じ大きさのまま（大きくすると「…」で切れるため） */
+:root[data-pc-on-phone="on"] .topbar-label { white-space: nowrap; flex: none; }
+:root[data-pc-on-phone="on"] .header-controls { margin-left: auto; }
+/* 追従タブの位置を、大きくなった上のバーに合わせる */
+:root[data-pc-on-phone="on"] .toolbar { top: 199px; }

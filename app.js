@@ -40,19 +40,29 @@
   if (mql && mql.addEventListener) mql.addEventListener("change", updateThemeButton);
   updateThemeButton();
 
-  /* ---------- 表示切り替え（PC / スマホ） ---------- */
+  /* ---------- 表示切り替え（PC / スマホ） ----------
+     スマホ（端末の短い辺 <= 599px）では、PC表示を選ぶと viewport を width=1280 にして
+     PCレイアウトを縮小表示する（index.html の head 内 GalleryView）。初期値はスマホ表示。
+     PC・タブレットでは従来どおり、スマホ表示は作品グリッドをスマホ枠（390px）に入れるプレビュー。 */
   var previewBtns = Array.prototype.slice.call(document.querySelectorAll("[data-preview-set]"));
-  function setPreview(mode) {
+  var view = window.GalleryView || null;
+  function isSmallDevice() { return !!(view && view.isSmallDevice()); }
+  function setPreview(mode, persist) {
     state.preview = mode === "phone" ? "phone" : "pc";
-    stage.setAttribute("data-preview", state.preview);
-    stageNote.hidden = state.preview !== "phone";
+    // スマホ本体では「スマホ枠」を重ねない（枠はPCでスマホ表示を試すためのもの）
+    var stageMode = isSmallDevice() ? "pc" : state.preview;
+    stage.setAttribute("data-preview", stageMode);
+    stageNote.hidden = stageMode !== "phone";
     previewBtns.forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-preview-set") === state.preview ? "true" : "false");
     });
+    if (view) { view.mode = state.preview; view.applyViewport(state.preview); }
+    if (persist && view) view.store(state.preview);
   }
   previewBtns.forEach(function (b) {
-    b.addEventListener("click", function () { setPreview(b.getAttribute("data-preview-set")); });
+    b.addEventListener("click", function () { setPreview(b.getAttribute("data-preview-set"), true); });
   });
+  setPreview(view ? view.mode : "pc", false);
 
   /* ---------- ジャンル ---------- */
   function genresInUse() {
@@ -233,7 +243,7 @@
   }
 
   /* ---------- 初期化 ---------- */
-  setPreview("pc");
+  // 表示モードは上の「表示切り替え」で初期化済み（スマホはスマホ表示、PCはPC表示。保存があればそれ）
   renderChips();
   renderGrid();
 })();
