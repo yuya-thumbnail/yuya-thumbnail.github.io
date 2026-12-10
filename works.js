@@ -25,7 +25,7 @@ window.WORKS = [
     id: "ai-1",
     image: "images/ai-1-2030-shigoto.jpg",
     before: "",
-    title: "2030年までに仕事の9割 全部AIに 人間は最後の1割を調整する",
+    title: "AI時代に“人間にしかできない仕事”はどれ？今から身につけるべきスキルを解説",
     duration: "14:20", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "1,800回", // 仮
@@ -37,7 +37,7 @@ window.WORKS = [
     id: "ai-2",
     image: "images/ai-2-2027-seisei.jpg",
     before: "",
-    title: "2027年末に生成AIが仕事を奪う",
+    title: "生成AIで真っ先に消える職種と、生き残る人の共通点｜今から3年でやるべきこと",
     duration: "11:36", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "2,400回", // 仮
@@ -49,7 +49,7 @@ window.WORKS = [
     id: "ai-3",
     image: "images/ai-3-kaiko.jpg",
     before: "",
-    title: "AI解雇 5年後に置き換わる仕事",
+    title: "【実例あり】すでに始まっているAIリストラの実態と、会社員が今日からできる対策",
     duration: "16:48", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "1,100回", // 仮
@@ -61,7 +61,7 @@ window.WORKS = [
     id: "ai-4",
     image: "images/ai-4-design.jpg",
     before: "",
-    title: "2030年までにデザインの9割はAIに置き換わります",
+    title: "デザイナーの仕事はなくなる？AI時代に選ばれるデザイナーになるための考え方",
     duration: "9:55", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "760回", // 仮

@@ -1260,3 +1260,38 @@ body { color: var(--text); }
 @media (max-width: 599px) {
   .flow-num > .flow-num-digit { transform: translate(0, -2.5px); }
 }
+
+/* ---- サムネの額縁をなくす（白の台紙・真鍮の外枠・影を削除し、画像を端まで表示。YouTube 風の小さな角丸） ---- */
+.thumb,
+.card:hover .thumb,
+:root[data-theme="dark"] .thumb,
+:root[data-theme="dark"] .card:hover .thumb {
+  padding: 0; border: 0; box-shadow: none; outline: 0;
+  background: transparent; border-radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .thumb,
+  :root:not([data-theme="light"]) .card:hover .thumb { border: 0; box-shadow: none; }
+}
+.thumb img { border-radius: 0; display: block; }
+.duration { right: 6px; bottom: 6px; }
+.thumb .ba-hint { left: 6px; bottom: 6px; }
+/* スマホ（1列）は横幅いっぱい・角丸なし（YouTube のスマホ表示と同じ） */
+@container device (max-width: 480px) {
+  .thumb, .card:hover .thumb { padding: 0; border: 0; border-radius: 0; }
+  .thumb img { border-radius: 0; }
+}
+@media (max-width: 599px) {
+  .thumb, .card:hover .thumb { padding: 0; border: 0; border-radius: 0; }
+  .thumb img { border-radius: 0; }
+}
+.capture-host .thumb { padding: 0 !important; border: 0 !important; box-shadow: none !important; }
+/* スマホではダークモードでも角丸なし */
+@media (max-width: 599px) {
+  :root[data-theme="dark"] .thumb, :root[data-theme="dark"] .card:hover .thumb,
+  :root:not([data-theme="light"]) .thumb, :root:not([data-theme="light"]) .card:hover .thumb { border-radius: 0; }
+}
+@container device (max-width: 480px) {
+  :root[data-theme="dark"] .thumb, :root[data-theme="dark"] .card:hover .thumb,
+  :root:not([data-theme="light"]) .thumb, :root:not([data-theme="light"]) .card:hover .thumb { border-radius: 0; }
+}
