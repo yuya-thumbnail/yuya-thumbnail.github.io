@@ -25,7 +25,7 @@ window.WORKS = [
     id: "ai-1",
     image: "images/ai-1-2030-shigoto.jpg",
     before: "",
-    title: "AI時代に“人間にしかできない仕事”はどれ？今から身につけるべきスキルを解説",
+    title: "人間にしかできない仕事はどれ？AI時代に残るスキル",
     duration: "14:20", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "1,800回", // 仮
@@ -37,7 +37,7 @@ window.WORKS = [
     id: "ai-2",
     image: "images/ai-2-2027-seisei.jpg",
     before: "",
-    title: "生成AIで真っ先に消える職種と、生き残る人の共通点｜今から3年でやるべきこと",
+    title: "生成AIで消える職種と、生き残る人の共通点",
     duration: "11:36", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "2,400回", // 仮
@@ -49,7 +49,7 @@ window.WORKS = [
     id: "ai-3",
     image: "images/ai-3-kaiko.jpg",
     before: "",
-    title: "【実例あり】すでに始まっているAIリストラの実態と、会社員が今日からできる対策",
+    title: "【実例】もう始まっているAIリストラの実態",
     duration: "16:48", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "1,100回", // 仮
@@ -61,7 +61,7 @@ window.WORKS = [
     id: "ai-4",
     image: "images/ai-4-design.jpg",
     before: "",
-    title: "デザイナーの仕事はなくなる？AI時代に選ばれるデザイナーになるための考え方",
+    title: "デザイナーは不要になる？AI時代に選ばれる人",
     duration: "9:55", // 仮
     channel: "AIラボ（サンプル）", // 仮
     views: "760回", // 仮
@@ -110,7 +110,7 @@ window.WORKS = [
     id: "fukugyo-4",
     image: "images/fukugyo-4-fukushunyu.jpg",
     before: "",
-    title: "本業を辞めずに収入の柱をもう1本。初月にやったことを全部話します", // ユーザー指定
+    title: "本業を辞めずに収入の柱をもう1本。初月にやったこと全部公開", // ユーザー指定
     duration: "15:42", // 仮
     channel: "副業ラボ（サンプル）", // 仮
     views: "2,100回", // ユーザー指定
