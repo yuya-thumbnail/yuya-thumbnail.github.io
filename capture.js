@@ -142,7 +142,7 @@ var OWNER_STORAGE_KEY = "gallery-owner";
         pixelRatio: PIXEL_RATIO,
         backgroundColor: bg,
         cacheBust: false,
-        skipFonts: false
+        skipFonts: true // Webフォントを使っていないので不要（file:// で styles.css を読みに行ってコンソールに出るメッセージも防ぐ）
       });
     }).then(function (blob) {
       host.remove();
