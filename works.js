@@ -25,7 +25,7 @@ window.WORKS = [
     id: "kinosaki-1",
     image: "images/kinosaki-1.jpg",
     before: "",
-    title: "城崎温泉｜プロが厳選する温泉宿5選", // ユーザー指定
+    title: "迷ったらここ！予算別に選ぶ失敗しない宿", // ユーザー指定
     duration: "12:18", // 仮
     channel: "旅ログ（サンプル）", // 仮
     views: "1,600回", // 仮
@@ -37,7 +37,7 @@ window.WORKS = [
     id: "kinosaki-2",
     image: "images/kinosaki-2.jpg",
     before: "",
-    title: "城崎にて｜夜の温泉街をゆっくり歩く", // ユーザー指定
+    title: "浴衣で外湯めぐり、夜の柳通りをお散歩", // ユーザー指定
     duration: "15:03", // 仮
     channel: "旅ログ（サンプル）", // 仮
     views: "2,200回", // 仮
@@ -49,7 +49,7 @@ window.WORKS = [
     id: "kinosaki-3",
     image: "images/kinosaki-3.jpg",
     before: "",
-    title: "兵庫県の秘境・城崎温泉に行ってきた", // ユーザー指定
+    title: "大阪から2時間半、7つの外湯がある温泉街", // ユーザー指定
     duration: "19:40", // 仮
     channel: "旅ログ（サンプル）", // 仮
     views: "3,100回", // 仮
@@ -61,7 +61,7 @@ window.WORKS = [
     id: "kinosaki-4",
     image: "images/kinosaki-4.jpg",
     before: "",
-    title: "城崎温泉 1泊2日の旅Vlog", // ユーザー指定
+    title: "カニと外湯を満喫するモデルコース完全版", // ユーザー指定
     duration: "21:25", // 仮
     channel: "旅ログ（サンプル）", // 仮
     views: "1,300回", // 仮
